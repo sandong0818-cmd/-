@@ -5,15 +5,10 @@
       "key": "my_library_cms",
       "name": "我的片库",
       "type": 1,
-      "api": "https://cdn.jsdelivr.net/gh/sandong0818-cmd/-@main/cms.json",
+      "api": "https://raw.githubusercontent.com/sandong0818-cmd/-/main/cms.json?",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "categories": [
-        "演示",
-        "电影",
-        "剧集"
-      ]
+      "filterable": 0
     },
     {
       "key": "my_library_py",
