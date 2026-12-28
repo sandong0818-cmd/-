@@ -37,7 +37,7 @@
         "items": [
           {
             "id": "demo-big-buck-bunny",
-            "title": "大雄兔 Big Buck Bunny（开源演示片）",
+            "title": "海洋 Oceans（MP4 直链演示）",
             "category": "demo",
             "category_name": "演示",
             "poster": "",
@@ -47,7 +47,11 @@
             "episodes": [
               {
                 "name": "正片",
-                "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+                "url": "https://vjs.zencdn.net/v/oceans.mp4"
+              },
+              {
+                "name": "备用片源",
+                "url": "https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-576p.mp4"
               }
             ]
           },
@@ -62,12 +66,12 @@
             "description": "公开的 HLS 测试流，用来验证 m3u8 格式在影视仓里能不能播。",
             "episodes": [
               {
-                "name": "Mux 测试流",
-                "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
-              },
-              {
                 "name": "Apple 测试流",
                 "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+              },
+              {
+                "name": "Tears of Steel 测试流",
+                "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
               }
             ]
           },
