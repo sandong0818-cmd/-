@@ -1,0 +1,75 @@
+{
+  "name": "我的片库",
+  "categories": [
+    {
+      "id": "demo",
+      "name": "演示"
+    },
+    {
+      "id": "movie",
+      "name": "电影"
+    },
+    {
+      "id": "series",
+      "name": "剧集"
+    }
+  ],
+  "items": [
+    {
+      "id": "demo-big-buck-bunny",
+      "title": "大雄兔 Big Buck Bunny（开源演示片）",
+      "category": "demo",
+      "category_name": "演示",
+      "poster": "",
+      "year": "2008",
+      "remarks": "MP4 直链演示",
+      "description": "Blender 基金会开源电影，用来验证你的线路能不能正常播放。整理好自己的片库后，把这一条删掉或换成你的视频即可。",
+      "episodes": [
+        {
+          "name": "正片",
+          "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+        }
+      ]
+    },
+    {
+      "id": "demo-hls",
+      "title": "HLS 测试流（m3u8 演示）",
+      "category": "demo",
+      "category_name": "演示",
+      "poster": "",
+      "year": "",
+      "remarks": "m3u8 演示",
+      "description": "公开的 HLS 测试流，用来验证 m3u8 格式在影视仓里能不能播。",
+      "episodes": [
+        {
+          "name": "Mux 测试流",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "name": "Apple 测试流",
+          "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+        }
+      ]
+    },
+    {
+      "id": "demo-flower",
+      "title": "花开延时（CC0 演示短片）",
+      "category": "demo",
+      "category_name": "演示",
+      "poster": "",
+      "year": "",
+      "remarks": "多集写法演示",
+      "description": "这一条演示多集的写法：episodes 里每一项就是一集。",
+      "episodes": [
+        {
+          "name": "第1集",
+          "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+        },
+        {
+          "name": "第2集",
+          "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+        }
+      ]
+    }
+  ]
+}
