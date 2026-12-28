@@ -38,7 +38,7 @@ _DEMO_MANIFEST = {
             "episodes": [
                 {
                     "name": "正片",
-                    "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
+                    "url": "https://vjs.zencdn.net/v/oceans.mp4",
                 }
             ],
         },
@@ -50,7 +50,7 @@ _DEMO_MANIFEST = {
             "remarks": "m3u8 演示",
             "description": "公开的 HLS 测试流。",
             "episodes": [
-                {"name": "Mux 测试流", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"},
+                {"name": "Akamai 测试流", "url": "https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8"},
                 {
                     "name": "Apple 测试流",
                     "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8",

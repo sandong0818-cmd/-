@@ -63,7 +63,7 @@
       "vod_score": "0.0",
       "vod_status": 1,
       "vod_play_from": "我的片库",
-      "vod_play_url": "Apple 测试流$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8#Tears of Steel 测试流$https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+      "vod_play_url": "Akamai 测试流$https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8#Tears of Steel 测试流$https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
       "vod_id": 3,
