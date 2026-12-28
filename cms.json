@@ -28,7 +28,7 @@
       "type_id": 1,
       "type_id_1": 0,
       "type_name": "演示",
-      "vod_name": "大雄兔 Big Buck Bunny（开源演示片）",
+      "vod_name": "海洋 Oceans（MP4 直链演示）",
       "vod_pic": "https://archive.org/services/img/BigBuckBunny_124",
       "vod_remarks": "MP4 直链演示",
       "vod_year": "2008",
@@ -42,7 +42,7 @@
       "vod_score": "8.0",
       "vod_status": 1,
       "vod_play_from": "我的片库",
-      "vod_play_url": "正片$https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+      "vod_play_url": "正片$https://vjs.zencdn.net/v/oceans.mp4#备用片源$https://cdn.plyr.io/static/demo/View_From_A_Blue_Moon_Trailer-576p.mp4"
     },
     {
       "vod_id": 2,
@@ -63,7 +63,7 @@
       "vod_score": "0.0",
       "vod_status": 1,
       "vod_play_from": "我的片库",
-      "vod_play_url": "Mux 测试流$https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8#Apple 测试流$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+      "vod_play_url": "Apple 测试流$https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8#Tears of Steel 测试流$https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
     },
     {
       "vod_id": 3,
